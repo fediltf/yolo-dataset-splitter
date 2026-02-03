@@ -1,0 +1,4 @@
+/pyproject.toml
+/.venv/
+/uv.lock
+.idea
